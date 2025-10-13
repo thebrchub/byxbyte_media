@@ -145,10 +145,10 @@ function CTASection() {
       transition={{ duration: 0.8 }}
     >
       <h2 className="text-4xl md:text-5xl font-bold mb-6 bg-gradient-to-r from-white via-gray-200 to-gray-400 bg-clip-text text-transparent">
-        Let’s Build Something Remarkable
+        Let's Build Something Remarkable
       </h2>
       <p className="text-xl text-gray-300 mb-12 max-w-2xl mx-auto">
-        Whether it’s a brand film, a digital campaign, or full-stack development, we’ll bring your vision to life.
+        Whether it's a brand film, a digital campaign, or full-stack development, we'll bring your vision to life.
       </p>
       <div className="flex flex-col sm:flex-row gap-4 justify-center">
         <Link href="/Contact" className="inline-flex items-center gap-2 px-10 py-5 bg-white text-black font-bold rounded-2xl shadow-xl hover:-translate-y-1 transition group">
@@ -167,35 +167,32 @@ function CTASection() {
 /* ------------------ Main ------------------ */
 export default function Home() {
   return (
-    <main className="flex flex-col min-h-screen overflow-x-hidden bg-black bg-grid-white/[0.02] text-white relative overflow-hidden">
+    <main className="min-h-screen bg-black bg-grid-white/[0.02] text-white relative">
       {/* Fixed decorative blurs */}
-      <div className="fixed top-1/4 left-1/4 w-72 h-72 bg-blue-500/5 rounded-full blur-3xl pointer-events-none"></div>
-      <div className="fixed bottom-1/4 right-1/4 w-72 h-72 bg-purple-500/5 rounded-full blur-3xl pointer-events-none"></div>
+      <div className="fixed top-1/4 left-1/4 w-72 h-72 bg-blue-500/5 rounded-full blur-3xl pointer-events-none -z-10"></div>
+      <div className="fixed bottom-1/4 right-1/4 w-72 h-72 bg-purple-500/5 rounded-full blur-3xl pointer-events-none -z-10"></div>
 
-      {/* Scrollable content */}
-      <div className="flex-1 overflow-y-auto custom-scrollbar z-10 flex flex-col">
-        <Header />
-        <Hero />
-        <AboutSection />
+      {/* Content */}
+      <Header />
+      <Hero />
+      <AboutSection />
 
-        <section className="py-32 max-w-7xl mx-auto px-6">
-          <h2 className="text-5xl md:text-6xl font-bold mb-20 text-center bg-gradient-to-r from-white via-gray-200 to-gray-400 bg-clip-text text-transparent">
-            Our Services
-          </h2>
-          <ServicesPreview />
-        </section>
+      <section className="py-32 max-w-7xl mx-auto px-6">
+        <h2 className="text-5xl md:text-6xl font-bold mb-20 text-center bg-gradient-to-r from-white via-gray-200 to-gray-400 bg-clip-text text-transparent">
+          Our Services
+        </h2>
+        <ServicesPreview />
+      </section>
 
-        <section className="py-32 max-w-7xl mx-auto px-6">
-          <h2 className="text-5xl md:text-6xl font-bold mb-20 text-center bg-gradient-to-r from-white via-gray-200 to-gray-400 bg-clip-text text-transparent">
-            Featured Works
-          </h2>
-          <WorksPreview />
-        </section>
+      <section className="py-32 max-w-7xl mx-auto px-6">
+        <h2 className="text-5xl md:text-6xl font-bold mb-20 text-center bg-gradient-to-r from-white via-gray-200 to-gray-400 bg-clip-text text-transparent">
+          Featured Works
+        </h2>
+        <WorksPreview />
+      </section>
 
-        <Testimonials />
-        <CTASection />
-        
-      </div>
+      <Testimonials />
+      <CTASection />
     </main>
   );
 }

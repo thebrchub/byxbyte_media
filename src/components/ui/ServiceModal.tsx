@@ -162,78 +162,96 @@ export default function ServiceModal({
             )}
 
             {activeTab === "gallery" && (
-  <motion.div
-    initial={{ opacity: 0, y: 20 }}
-    animate={{ opacity: 1, y: 0 }}
-    className="space-y-6"
-  >
-    {service.beforeAfterPairs?.length ? (
-      <div>
-        <h3 className="text-xl sm:text-2xl font-bold text-white mb-4">
-          Before & After Samples
-        </h3>
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-          {service.beforeAfterPairs.map((pair, index) => (
-            <div
-              key={index}
-              className="rounded-xl overflow-hidden bg-gray-900 p-2"
-            >
-              {pair.before && pair.after ? (
-                <ReactCompareImage
-                  leftImage={pair.before}
-                  rightImage={pair.after}
-                  sliderLineColor="#3B82F6"
-                  sliderPositionPercentage={50}
-                  handleSize={20}
-                  handle={
-                    <div className="w-4 h-4 bg-blue-500 rounded-full border-2 border-white shadow-md"></div>
-                  }
-                  style={{ pointerEvents: "auto" }}  // 👈 ensures drag works
-                />
-              ) : (
-                <div className="text-gray-400 text-center py-6 text-sm">
-                  Image not available
-                </div>
-              )}
-            </div>
-          ))}
-        </div>
-      </div>
-    ) : (
-      <p className="text-gray-400 text-center py-8">No images available</p>
-    )}
-  </motion.div>
-)}
-
+              <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                className="space-y-6"
+              >
+                {service.beforeAfterPairs?.length ? (
+                  <div>
+                    <h3 className="text-xl sm:text-2xl font-bold text-white mb-4">
+                      Before & After Samples
+                    </h3>
+                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                      {service.beforeAfterPairs.map((pair, index) => (
+                        <div
+                          key={index}
+                          className="rounded-xl overflow-hidden bg-gray-900 p-2"
+                        >
+                          {pair.before && pair.after ? (
+                            <ReactCompareImage
+                              leftImage={pair.before}
+                              rightImage={pair.after}
+                              sliderLineColor="#3B82F6"
+                              sliderPositionPercentage={50}
+                              handleSize={20}
+                              handle={
+                                <div className="w-4 h-4 bg-blue-500 rounded-full border-2 border-white shadow-md"></div>
+                              }
+                              style={{ pointerEvents: "auto" }}
+                            />
+                          ) : (
+                            <div className="text-gray-400 text-center py-6 text-sm">
+                              Image not available
+                            </div>
+                          )}
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                ) : service.gallery?.length ? (
+                  <div>
+                    <h3 className="text-xl sm:text-2xl font-bold text-white mb-4">
+                      Gallery
+                    </h3>
+                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                      {service.gallery.map((img, index) => (
+                        <div
+                          key={index}
+                          className="rounded-xl overflow-hidden bg-gray-900 aspect-video relative"
+                        >
+                          <img
+                            src={img}
+                            alt={`${service.title} ${index + 1}`}
+                            className="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
+                          />
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                ) : (
+                  <p className="text-gray-400 text-center py-8">No images available</p>
+                )}
+              </motion.div>
+            )}
 
             {activeTab === "process" && hasProcess && (
-  <motion.div
-    initial={{ opacity: 0, y: 20 }}
-    animate={{ opacity: 1, y: 0 }}
-    className="space-y-10"
-  >
-    <h3 className="text-lg sm:text-2xl font-bold text-white text-center">
-      Our Process
-    </h3>
+              <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                className="space-y-10"
+              >
+                <h3 className="text-lg sm:text-2xl font-bold text-white text-center">
+                  Our Process
+                </h3>
 
-    {service.process?.map((phase, phaseIndex) => {
-      const steps = phase.steps.map((step, idx) => ({
-        title: step.title,             // ✅ already structured
-        description: step.description, // ✅ use directly
-        image: step.img || `/images/${phase.title.toLowerCase()}-${idx + 1}.jpg`, // fallback
-      }));
+                {service.process?.map((phase, phaseIndex) => {
+                  const steps = phase.steps.map((step, idx) => ({
+                    title: step.title,
+                    description: step.description,
+                    image: step.img || `/images/${phase.title.toLowerCase()}-${idx + 1}.jpg`,
+                  }));
 
-      return (
-        <CarouselSection
-          key={phaseIndex}
-          title={phase.title}
-          steps={steps}
-        />
-      );
-    })}
-  </motion.div>
-)}
-
+                  return (
+                    <CarouselSection
+                      key={phaseIndex}
+                      title={phase.title}
+                      steps={steps}
+                    />
+                  );
+                })}
+              </motion.div>
+            )}
           </div>
 
           {/* Footer */}

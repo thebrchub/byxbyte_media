@@ -32,8 +32,9 @@ export const postProductionWorks: ServiceItem[] = [
 
 export const scriptWritingWorks: ServiceItem[] = [
   { name: "Script01", title: "", img: "/works/script01.png" },
-  // { name: "Script02", title: "", img: "/works/script02.png" },
-  // { name: "Script03", title: "", img: "/works/script03.png" },
+  { name: "Script02", title: "", img: "/works/script02.jpg" },
+  { name: "Script03", title: "", img: "/works/script03.jpg" },
+  { name: "Script04", title: "", img: "/works/script04.jpg" },
 ];
 
 export const storyboardingWorks: ServiceItem[] = [
@@ -81,7 +82,7 @@ export const servicesData: Service[] = [
           {
             title: "Filming",
             description: "High-quality footage with professional cameras and crew",
-            img: "/works/steps/production-1.jpg",
+            img: "/works/steps/works01.png",
           },
           {
             title: "Lighting Setup",
@@ -96,7 +97,7 @@ export const servicesData: Service[] = [
           {
             title: "Direction",
             description: "Guiding talent to deliver authentic performances",
-            img: "/works/steps/production-4.jpg",
+            img: "/works/steps/works03.png",
           },
         ],
       },
@@ -111,7 +112,7 @@ export const servicesData: Service[] = [
       {
         title: "Color Grading",
         description: "Create mood and align with brand identity",
-        img: "/works/steps/postproduction-2.png",
+        img: "/works/steps/post02.png",
       },
       {
         title: "Sound Design & Mixing",
@@ -121,16 +122,19 @@ export const servicesData: Service[] = [
       {
         title: "Final Delivery",
         description: "Optimized formats for TV, web, and social media",
-        img: "/works/steps/postproduction-4.jpg",
+        img: "/works/steps/works04.png",
       },
     ],
   },
 
     ],
     gallery: [
-      "/api/placeholder/600/400",
-      "/api/placeholder/600/400",
-      "/api/placeholder/600/400",
+      "/works/steps/postproduction-3.jpg",
+      "/works/steps/works04.png",
+      "/works/steps/postproduction-1.jpg",
+      "/works/steps/works03.png",
+      "/works/steps/works01.png",
+      "/works/steps/production-2.jpg",
     ],
     className: "md:col-span-4 lg:col-span-2 row-span-1 h-64",
     titleClassName: "justify-start items-start text-white",
@@ -163,7 +167,7 @@ export const servicesData: Service[] = [
       { before: "/works/colorgrading/grade08-before.png", after: "/works/colorgrading/grade08-after.png" },
       { before: "/works/colorgrading/grade09-before.png", after: "/works/colorgrading/grade09-after.png" },
       { before: "/works/colorgrading/grade10-before.png", after: "/works/colorgrading/grade10-after.png" },
-      { before: "/works/colorgrading/grade11-before.png", after: "/works/colorgrading/grade11-after.png" },
+      // { before: "/works/colorgrading/grade11-before.png", after: "/works/colorgrading/grade11-after.png" },
       { before: "/works/colorgrading/grade12-before.png", after: "/works/colorgrading/grade12-after.png" },
     ],
     className: "md:col-span-4 lg:col-span-2 row-span-1 h-64",
@@ -208,7 +212,7 @@ export const servicesData: Service[] = [
           {
             title: "Filming",
             description: "High-quality footage with professional cameras and crew",
-            img: "/works/steps/production-1.jpg",
+            img: "/works/steps/works01.png",
           },
           {
             title: "Lighting Setup",
@@ -223,7 +227,7 @@ export const servicesData: Service[] = [
           {
             title: "Direction",
             description: "Guiding talent to deliver authentic performances",
-            img: "/works/steps/production-4.jpg",
+            img: "/works/steps/works03.png",
           },
         ],
       },
@@ -238,7 +242,7 @@ export const servicesData: Service[] = [
       {
         title: "Color Grading",
         description: "Create mood and align with brand identity",
-        img: "/works/steps/postproduction-2.png",
+        img: "/works/steps/post02.png",
       },
       {
         title: "Sound Design & Mixing",
@@ -248,13 +252,13 @@ export const servicesData: Service[] = [
       {
         title: "Final Delivery",
         description: "Optimized formats for TV, web, and social media",
-        img: "/works/steps/postproduction-4.jpg",
+        img: "/works/steps/works04.png",
       },
     ],
   },
 
     ],
-    gallery: ["/api/placeholder/600/400", "/api/placeholder/600/400"],
+    gallery: ["/works/steps/postproduction-1.jpg", "/works/steps/postproduction-3.jpg", "/works/steps/post02.png"],
     className: "md:col-span-2 lg:col-span-1 row-span-2 h-96 md:h-[32rem]",
     titleClassName: "justify-start items-start text-white",
     descriptionClassName: "text-gray-300",
@@ -292,7 +296,7 @@ export const servicesData: Service[] = [
       "Technical Annotations",
       "Digital & Traditional Methods"
     ],
-    gallery: ["/api/placeholder/600/400", "/api/placeholder/600/400"],
+    gallery: ["/works/steps/script02.png","/works/story04.png", "/works/story03.png","/works/story01.png"],
     className: "md:col-span-2 lg:col-span-1 row-span-1 h-64",
     titleClassName: "justify-start items-start text-white text-xl",
     descriptionClassName: "text-gray-300 text-sm",

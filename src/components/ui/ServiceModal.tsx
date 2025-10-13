@@ -4,6 +4,7 @@ import { useState, useEffect, useCallback } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { X, ChevronLeft, ChevronRight, CheckCircle } from "lucide-react";
 import dynamic from "next/dynamic";
+import Image from "next/image";
 import { Service } from "../type/service";
 import CarouselSection from "./CarouselSection";
 

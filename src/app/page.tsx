@@ -145,10 +145,10 @@ function CTASection() {
       transition={{ duration: 0.8 }}
     >
       <h2 className="text-4xl md:text-5xl font-bold mb-6 bg-gradient-to-r from-white via-gray-200 to-gray-400 bg-clip-text text-transparent">
-        Let's Build Something Remarkable
+        Let&apos;ss Build Something Remarkable
       </h2>
       <p className="text-xl text-gray-300 mb-12 max-w-2xl mx-auto">
-        Whether it's a brand film, a digital campaign, or full-stack development, we'll bring your vision to life.
+        Whether it&apos;s a brand film, a digital campaign, or full-stack development, we&apos;ll bring your vision to life.
       </p>
       <div className="flex flex-col sm:flex-row gap-4 justify-center">
         <Link href="/Contact" className="inline-flex items-center gap-2 px-10 py-5 bg-white text-black font-bold rounded-2xl shadow-xl hover:-translate-y-1 transition group">
